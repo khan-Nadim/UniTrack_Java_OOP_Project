@@ -1,0 +1,10 @@
+Theory|CSE-1101|Programming Fundamentals|3.0|40|F001|
+Theory|CSE-1201|Object Oriented Programming|3.0|40|F001|CSE-1101
+Theory|CSE-1301|Data Structures|3.0|35|F002|CSE-1201
+Theory|MAT-1101|Calculus|3.0|40|F003|
+Lab|CSE-1102|Programming Lab|1.5|25|F002|
+Lab|CSE-1202|OOP Lab|1.5|25|F002|CSE-1102
+Theory|CSE-1401|Algorithms|3.0|35|F004|CSE-1301
+Theory|CSE-1501|Database Systems|3.0|40|F005|
+Theory|CSE-2101|Operating Systems|3.0|35|F001|CSE-1301
+Lab|CSE-2102|Database Systems Lab|1.5|25|F004|
